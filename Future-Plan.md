@@ -6,9 +6,10 @@
 - [ ] Make the "Player Skull", which is an Golden Apple now, into a real Player Skull with effect and should be eatable.
    - [x] Add player name on the golden apple. (Actually done)
 - [ ] World Border support for UHC Worlds.
-- [x] Make it a mod that could be not required on client when installed on server, like ForgeEssentials.(be3258fb86410ba09cdd2a7c5d2ce601e75879e4)
+- [x] Make it a mod that could be not required on client when installed on server, like ForgeEssentials.[Finishing commit] (https://github.com/3TUSK/UHC-Reloaded/commit/be3258fb86410ba09cdd2a7c5d2ce601e75879e4)
 - [ ] Support [ForgeEssentials] (https://github.com/ForgeEssentials/ForgeEssentialsMain) (When ForgeEssentials has moved to 1.8)
 
+Those are copied from the UHC plugin page:
 >- [ ] Configurable players per team (1 for individual)
 - [ ] Health in tab
 - [ ] Lobby
